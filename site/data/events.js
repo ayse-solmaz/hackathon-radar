@@ -1,10 +1,10 @@
 window.HACKRADAR_DATA = {
- "updated_at": "2026-11-30T13:00:52+00:00",
- "count": 315,
+ "updated_at": "2026-11-30T14:41:17+00:00",
+ "count": 316,
  "sources": {
-  "Devpost": 150,
+  "Devpost": 151,
   "MLH": 24,
-  "Luma": 325,
+  "Luma": 328,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 3,
@@ -367,6 +367,25 @@ window.HACKRADAR_DATA = {
    "id": "d611859f3eb4"
   },
   {
+   "title": "Build Station: Winter Challenge Kickoff",
+   "url": "https://luma.com/19atiqxl",
+   "source": "Luma",
+   "type": "yarisma",
+   "organizer": "Superteam Vietnam",
+   "location": "https://x.com/SuperteamVN",
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/ud/0dc65866-782a-47ef-82d7-f0e90f071af3.png",
+   "summary": "Superteam Vietnam",
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "id": "75a5fa047ad5"
+  },
+  {
    "title": "Build With Web Data Hackathon",
    "url": "https://luma.com/krhgootf",
    "source": "Luma",
@@ -529,25 +548,6 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-11-11",
    "id": "07937b4b4816"
-  },
-  {
-   "title": "merry vibe-mas: festive hackathon w/ tiiny.host + plugged",
-   "url": "https://luma.com/merryvibemas26",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "PLUGGED",
-   "location": "London, United Kingdom",
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/g7/4797562c-39b7-431b-8eea-915ca45b9106.png",
-   "summary": "PLUGGED",
-   "tags": [],
-   "first_seen": "2026-11-30",
-   "id": "42d2e027f950"
   },
   {
    "title": "thanksgiving thank you hackathon",
@@ -729,6 +729,27 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-11-30",
    "id": "46e9adda590c"
+  },
+  {
+   "title": "EAS5440 Technology Innovation & Entrepreneurship (Fall 2026)",
+   "url": "https://eas5440-2630.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "University of Penn",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2026-12-03",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/831/776/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Education"
+   ],
+   "first_seen": "2026-11-30",
+   "id": "3f0a6c6b2db3"
   },
   {
    "title": "Fanshawe Hacks",
@@ -1261,6 +1282,25 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-11-24",
    "id": "d7b0abf503b2"
+  },
+  {
+   "title": "Health Frontier NYC Hackathon 🗽",
+   "url": "https://luma.com/6bwgvqrc",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/c6/8e6e9abb-87ec-438e-85f4-d8dbfec884c5.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "id": "941081a1bb62"
   },
   {
    "title": "MuSE @ NYU x Polyverse :: Sound Design Contest",
@@ -2660,25 +2700,6 @@ window.HACKRADAR_DATA = {
    "id": "8f7d348d3dab"
   },
   {
-   "title": "Grok Bot Hackathon Chiang Mai",
-   "url": "https://luma.com/exh101mk",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "SpaceXSI for Chiang Mai, Thailand",
-   "location": "Mueang Chiang Mai District, Thailand",
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/zc/81c98a94-dc9c-48e5-9745-e4ec6d8f0615.png",
-   "summary": "SpaceXSI for Chiang Mai, Thailand",
-   "tags": [],
-   "first_seen": "2026-11-29",
-   "id": "7f7b80ab472c"
-  },
-  {
    "title": "Gurugram QA Meetup- AI in Testing: Workshop + Hackathon",
    "url": "https://luma.com/browse-dqqo",
    "source": "Luma",
@@ -4041,25 +4062,6 @@ window.HACKRADAR_DATA = {
    "id": "00b8e9f375e1"
   },
   {
-   "title": "Hackathon CentraleSupélec Metz",
-   "url": "https://luma.com/zfgoy4le",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Metz, France",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/e0/56c64464-071b-4081-ab6f-99bd2f6617e7.png",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-11-30",
-   "id": "fb7d8f54ad8e"
-  },
-  {
    "title": "Hackathon CentraleSupélec Paris-Saclay",
    "url": "https://luma.com/58kx85iy",
    "source": "Luma",
@@ -4798,6 +4800,25 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-10-30",
    "id": "40e181d5284a"
+  },
+  {
+   "title": "HACKATON 2027",
+   "url": "https://luma.com/19zhkm6j",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": null,
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-02.png",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "id": "5c58f9ce2bd7"
   },
   {
    "title": "HACKRISE'26 ",
