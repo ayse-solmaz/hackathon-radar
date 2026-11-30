@@ -1,10 +1,10 @@
 window.HACKRADAR_DATA = {
- "updated_at": "2026-11-30T13:00:04+00:00",
- "count": 312,
+ "updated_at": "2026-11-30T13:00:52+00:00",
+ "count": 315,
  "sources": {
   "Devpost": 150,
   "MLH": 24,
-  "Luma": 247,
+  "Luma": 325,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 3,
@@ -529,6 +529,25 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-11-11",
    "id": "07937b4b4816"
+  },
+  {
+   "title": "merry vibe-mas: festive hackathon w/ tiiny.host + plugged",
+   "url": "https://luma.com/merryvibemas26",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "PLUGGED",
+   "location": "London, United Kingdom",
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/g7/4797562c-39b7-431b-8eea-915ca45b9106.png",
+   "summary": "PLUGGED",
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "id": "42d2e027f950"
   },
   {
    "title": "thanksgiving thank you hackathon",
@@ -2477,6 +2496,25 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-11-27",
    "id": "5519dcd2b9df"
+  },
+  {
+   "title": "Madison Avenue: The Media and Advertising Hackathon: Powered by Plug & Play VC and Base44",
+   "url": "https://luma.com/media-hack-nyc",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "localhost:nyc",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/oh/f8e75748-343f-416f-ae2c-559c13aaee24.png",
+   "summary": "localhost:nyc",
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "id": "5d0e62facd10"
   },
   {
    "title": "Open Sourcery F26 Showcase",
@@ -6381,6 +6419,25 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-10-30",
    "id": "d7e5acfa6461"
+  },
+  {
+   "title": "DOCK — Hackathon de IA aplicada a negocios",
+   "url": "https://luma.com/mgk0endv",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Montevideo, Uruguay",
+   "online": false,
+   "turkey": false,
+   "start": "2027-05-14",
+   "end": "2027-05-14",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/1g/c4c246be-fc5c-4ce0-bb2b-ab2a61cabadc.png",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "id": "27640aee7db2"
   },
   {
    "title": "DeveloperWeek New York 2027 Hackathon",
