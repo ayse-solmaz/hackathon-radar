@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-07T10:47:06+00:00",
+ "updated_at": "2026-12-07T14:24:13+00:00",
  "count": 306,
  "sources": {
-  "Devpost": 151,
+  "Devpost": 153,
   "MLH": 24,
-  "Luma": 314,
+  "Luma": 310,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 3,
   "Anbean Kampüs": 34,
-  "TEKNOFEST": 0,
+  "TEKNOFEST": 3,
   "Kaggle": 0,
   "Sosyal (Claude Code)": 2,
   "Sosyal (Serper)": 0
@@ -37,25 +37,6 @@
    ],
    "first_seen": "2026-10-30",
    "id": "9b2ff34e93fc"
-  },
-  {
-   "title": "CHRISTMAS MINIATURE PAINTING COMPETITION!!! - Slot 1",
-   "url": "https://luma.com/6mmivhur",
-   "source": "Luma",
-   "type": "yarisma",
-   "organizer": "Personal",
-   "location": "Singapore",
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/5m/e6e8eb36-84da-433b-991f-a650486a0a0b.png",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-11-29",
-   "id": "b0eb65243065"
   },
   {
    "title": "Creators AI Winter Challenge ",
@@ -148,25 +129,6 @@
    ],
    "first_seen": "2026-11-11",
    "id": "dfd711dace92"
-  },
-  {
-   "title": "Micro - Hackathon | Perth AI Builders",
-   "url": "https://luma.com/spacec-smbz",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Spacecubed Meetup",
-   "location": "Perth, WA",
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/4m/62d313d9-29cd-4e06-a384-20651a8448be.png",
-   "summary": "Spacecubed Meetup",
-   "tags": [],
-   "first_seen": "2026-12-05",
-   "id": "d32ecf7a84be"
   },
   {
    "title": "Minimalist Hack",
@@ -272,6 +234,25 @@
    ],
    "first_seen": "2026-11-30",
    "id": "26ef65c0a0d8"
+  },
+  {
+   "title": "Energy Hackathon",
+   "url": "https://luma.com/z5hmqsya",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": null,
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/gallery-images/mh/61829d4f-dce0-45be-91bd-ffb546b970e1",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-07",
+   "id": "b9a8da6d6d24"
   },
   {
    "title": "Gemini AI Mini-Hackathon | ₹4,500 Prize Pool + Official Certificates",
@@ -952,6 +933,29 @@
    "id": "cfcb45dc1607"
   },
   {
+   "title": "AI Sprouts Winter Hackathon",
+   "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "AI Sprouts",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2026-12-12",
+   "prize": "$100",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/032/433/datas/medium_square.jpg",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "first_seen": "2026-12-07",
+   "id": "dd49d2110708"
+  },
+  {
    "title": "AURTISM: The Nationwide Art Competition for Children with Autism",
    "url": "https://luma.com/p9x12p3u",
    "source": "Luma",
@@ -1480,23 +1484,23 @@
    "id": "c2ff70b5a254"
   },
   {
-   "title": "NextGen Hackacase Hackathon",
-   "url": "https://luma.com/rtydnu54",
+   "title": "Proof of Intelligence: AI Ideathon @muShenZhen",
+   "url": "https://luma.com/hackquest-tfaj",
    "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Chiyoda City, Japan",
+   "type": "ideathon",
+   "organizer": "HackQuest",
+   "location": "Shenzhen, Guangdong Province",
    "online": false,
    "turkey": false,
-   "start": "2026-12-12",
+   "start": "2026-12-13",
    "end": "2026-12-13",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/ul/c0420c5c-ea6d-4df3-9029-678beba525e5.png",
-   "summary": "Personal",
+   "image": "https://images.lumacdn.com/uploads/wc/e7ae1193-f0ac-424b-9cfa-575a32a4cdcd.png",
+   "summary": "HackQuest",
    "tags": [],
    "first_seen": "2026-12-07",
-   "id": "085928f4c394"
+   "id": "524fc4cd8366"
   },
   {
    "title": "System One Extraction Challenge",
@@ -1511,7 +1515,7 @@
    "end": "2026-12-13",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/zj/e7be2bed-0bdd-4315-bdfa-c574c390b5a1.jpg",
+   "image": "https://images.lumacdn.com/uploads/90/f47a61f5-fd33-4482-9f79-535e8a360ac8.jpg",
    "summary": "Personal",
    "tags": [],
    "first_seen": "2026-12-03",
@@ -3151,6 +3155,29 @@
    "id": "7bae5dbcd660"
   },
   {
+   "title": "DeFy'27",
+   "url": "https://defy-27.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "VIT Chennai",
+   "location": "VIT Chennai",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-10",
+   "prize": "₹ 100,000",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/123/048/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Blockchain",
+    "Open Ended"
+   ],
+   "first_seen": "2026-12-07",
+   "id": "fc57b10d2595"
+  },
+  {
    "title": "DeltaHacks",
    "url": "https://www.deltahacks.com/",
    "source": "MLH",
@@ -3271,6 +3298,25 @@
    ],
    "first_seen": "2026-11-26",
    "id": "2fa6deb6d6a1"
+  },
+  {
+   "title": "Su Altı Roket Yarışması",
+   "url": "https://www.teknofest.org/tr/yarismalar/su-alti-roket-yarismasi-mv649/",
+   "source": "TEKNOFEST",
+   "type": "yarisma",
+   "organizer": "TEKNOFEST",
+   "location": "Türkiye",
+   "online": null,
+   "turkey": true,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-10",
+   "prize": null,
+   "image": "https://cdn.teknofest.org/media/upload/userFormUpload/Ads%C4%B1z_tasar%C4%B1m_-_2025-01-24T165428.879_AKAXX.png",
+   "summary": null,
+   "tags": [],
+   "first_seen": "2026-12-07",
+   "id": "231534f4dde4"
   },
   {
    "title": "checkpoint 1 — games for good",
@@ -4139,25 +4185,6 @@
    "id": "d72d8ee3baca"
   },
   {
-   "title": "Ground Truth AI Hackathon",
-   "url": "https://luma.com/4fypk8eq",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Kampala, Uganda",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-28",
-   "end": "2027-01-28",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/uk/70dbc5fc-fa8b-4d7b-800c-9b109ecefecc.jpg",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-06",
-   "id": "6065ddd827bf"
-  },
-  {
    "title": "Buildathon: Women in the Built World",
    "url": "https://luma.com/xpokx91z",
    "source": "Luma",
@@ -4812,25 +4839,6 @@
    ],
    "first_seen": "2026-10-30",
    "id": "4d3e764af072"
-  },
-  {
-   "title": "COD AI Hackathon",
-   "url": "https://luma.com/72wnid98",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Glen Ellyn, IL",
-   "online": false,
-   "turkey": false,
-   "start": "2027-02-11",
-   "end": "2027-02-11",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/gallery-images/10/d507ae56-37b5-48b3-9613-98348dc949c3",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-06",
-   "id": "8a2c59819a00"
   },
   {
    "title": "DeveloperWeek 2027 Hackathon",
