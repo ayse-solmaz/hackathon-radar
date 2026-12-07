@@ -10,19 +10,19 @@
   "location": "Ankara",
   "online": false,
   "turkey": true,
-  "summary": "Aralık 2026'da Ankara Üniversitesi Gölbaşı Yerleşkesi'nde yapılacak yapay zekâ hackathonu; 60.000 TL ödül havuzu, 2-4 kişilik takımlar. Başvuru son tarihi ve gün bilgisi sayfada belirtilmemiş; başvurular yazgit.com üzerinden alınıyor."
+  "summary": "Aralık 2026'da Ankara Üniversitesi Gölbaşı Yerleşkesi'nde yapılacak yapay zekâ hackathonu; 60.000 TL ödül havuzu, 2-4 kişilik takımlar. Başvuru son tarihi sayfada belirtilmemiş; başvurular yazgit.com üzerinden alınıyor."
 },
 {
-  "title": "EY Yılın Girişimcisi Programı",
-  "url": "https://www.ey.com/tr_tr/entrepreneur-of-the-year",
+  "title": "Yarının Teknoloji Liderleri Yarışması (Turkcell)",
+  "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
   "platform": "Web",
   "type": "yarisma",
-  "organizer": "EY",
-  "deadline": "2026-12-31",
+  "organizer": "Turkcell",
+  "deadline": "2027-01-15",
   "event_date": null,
-  "location": "Online",
-  "online": true,
+  "location": "Türkiye",
+  "online": null,
   "turkey": true,
-  "summary": "Girişimciler için EY Yılın Girişimcisi yarışmasına çevrim içi başvuru; başvurular 31 Aralık 2026'ya kadar alınıyor. Kazanan Türkiye'yi dünya finaline temsil ediyor."
+  "summary": "Üniversite lisans öğrencilerine yönelik, ücretsiz teknoloji proje yarışması; başvuru dönemi 8 Ekim 2026 - 15 Ocak 2027 olarak yazıyor, ancak ana sayfada 'Başvurular Yakında!' ifadesi de var, bu yüzden güncel başvuru durumu resmi siteden doğrulanmalı. Ödül havuzu 3.500.000 TL."
 }
 ]}
