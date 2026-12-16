@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T15:52:27+00:00",
- "count": 299,
+ "updated_at": "2026-12-16T15:53:26+00:00",
+ "count": 304,
  "sources": {
   "Devpost": 148,
   "MLH": 24,
-  "Luma": 235,
+  "Luma": 316,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 3,
@@ -449,6 +449,25 @@
    ],
    "first_seen": "2026-12-05",
    "id": "41b95aac7d62"
+  },
+  {
+   "title": "AI for Hackathons: From Idea to Prototype",
+   "url": "https://luma.com/dolmj89n",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "OpenAI Student Collective At Aditya University",
+   "location": "Surampalem, India",
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/gallery-images/43/249caab2-d8da-4750-9b81-e3a2c7147ae8.png",
+   "summary": "OpenAI Student Collective At Aditya University",
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "id": "f1c692d39c50"
   },
   {
    "title": "Bloque Solidario: Hackathon Express con Propósito",
@@ -2747,6 +2766,25 @@
    "id": "8ead61fbd2c0"
   },
   {
+   "title": "Cold Call: The GTM Hackathon",
+   "url": "https://luma.com/gtm-hack-nyc",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "localhost:nyc",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/fn/047d9541-6877-4b93-aeba-c2d003cf8021.jpg",
+   "summary": "localhost:nyc",
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "id": "fda03955ba38"
+  },
+  {
    "title": "House London! #4 | Data Hackathon",
    "url": "https://luma.com/47pikxpr",
    "source": "Luma",
@@ -3467,6 +3505,25 @@
    "tags": [],
    "first_seen": "2026-12-11",
    "id": "a097a06cf531"
+  },
+  {
+   "title": "OpenAI Student Collective Codex Hackathon (Northeastern)",
+   "url": "https://luma.com/3y507ufp",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Northeastern",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/vc/709e2c94-c960-4df0-95dd-e063fdfa9aef.png",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "id": "ae74a2e5e7be"
   },
   {
    "title": "TechNova",
@@ -4634,6 +4691,25 @@
    "tags": [],
    "first_seen": "2026-11-16",
    "id": "1b62dab9721f"
+  },
+  {
+   "title": "Utrecht Ecosystem Hackathon 2027",
+   "url": "https://luma.com/dyn4h76l",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Home Assistant Meetups",
+   "location": "Utrecht, Netherlands",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-17",
+   "end": "2027-02-18",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/tz/09b0f3d8-9ca2-441c-ba1a-73ad42dd4b62.png",
+   "summary": "Home Assistant Meetups",
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "id": "7860a8d97b4c"
   },
   {
    "title": "Business Battlefield 2027",
@@ -5936,6 +6012,25 @@
    ],
    "first_seen": "2026-11-12",
    "id": "827e69e178de"
+  },
+  {
+   "title": "CMU Startup Competition (Hosted by Hunting Unicorns)",
+   "url": "https://luma.com/5ai0xahb",
+   "source": "Luma",
+   "type": "yarisma",
+   "organizer": "Personal",
+   "location": "Pittsburgh, PA",
+   "online": false,
+   "turkey": false,
+   "start": "2027-04-22",
+   "end": "2027-04-22",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/ou/d15fc7a4-1ee4-40ba-8eb8-d8d64ea15019.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "id": "5f8ab1e2dfa7"
   },
   {
    "title": "UPenn Startup Competition (Hosted by Hunting Unicorns)",
