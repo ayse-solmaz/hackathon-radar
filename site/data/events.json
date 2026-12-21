@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T10:13:49+00:00",
+ "updated_at": "2026-12-21T11:18:57+00:00",
  "count": 309,
  "sources": {
   "Devpost": 150,
@@ -7,7 +7,7 @@
   "Luma": 318,
   "Coderspace": 1,
   "Techcareer": 0,
-  "Youthall": 3,
+  "Youthall": 2,
   "Anbean Kampüs": 34,
   "TEKNOFEST": 3,
   "Kaggle": 0,
@@ -637,6 +637,25 @@
    ],
    "first_seen": "2026-12-05",
    "id": "57391b43c47a"
+  },
+  {
+   "title": "START UP NEST PITCH COMPETITION",
+   "url": "https://luma.com/5ajshj54",
+   "source": "Luma",
+   "type": "yarisma",
+   "organizer": "Personal",
+   "location": "الخبر, Saudi Arabia",
+   "online": false,
+   "turkey": false,
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/69/8f6aa7da-977f-4e42-aa6d-2fa5b2192ca0.png",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "id": "513969a15436"
   },
   {
    "title": "Smart Infrastructure",
@@ -6135,25 +6154,6 @@
    ],
    "first_seen": "2026-12-16",
    "id": "a0591747e997"
-  },
-  {
-   "title": "Sell Me This Pen: The Fintech Hackathon",
-   "url": "https://luma.com/fintech-hack-nyc",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "localhost:nyc",
-   "location": "New York, NY",
-   "online": false,
-   "turkey": false,
-   "start": "2027-05-01",
-   "end": "2027-05-01",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/hu/a7038407-0cf0-40d6-8e68-749f72cbe95a.webp",
-   "summary": "localhost:nyc",
-   "tags": [],
-   "first_seen": "2026-12-21",
-   "id": "6c0159c2fc84"
   },
   {
    "title": "SVC Hackathon 2027",
