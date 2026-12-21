@@ -1,10 +1,10 @@
 window.HACKRADAR_DATA = {
- "updated_at": "2026-12-21T10:12:55+00:00",
- "count": 306,
+ "updated_at": "2026-12-21T10:13:49+00:00",
+ "count": 309,
  "sources": {
   "Devpost": 150,
   "MLH": 24,
-  "Luma": 233,
+  "Luma": 318,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 3,
@@ -1797,6 +1797,25 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-12-16",
    "id": "6d1bac997c8d"
+  },
+  {
+   "title": "Vice City Global AI Hackathon",
+   "url": "https://luma.com/agentic-201b",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Agentic Day Calendar",
+   "location": "Miami, FL",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/api-uploads/v3/dd704995-0e4c-4661-a555-28dc04fb40dd.png",
+   "summary": "Agentic Day Calendar",
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "id": "9d24894a5877"
   },
   {
    "title": "World Models Overnight Hackathon",
@@ -5695,6 +5714,25 @@ window.HACKRADAR_DATA = {
    "id": "a7b2b50977ac"
   },
   {
+   "title": "NYU Startup Pitch Competition (Hosted by Hunting Unicorns)",
+   "url": "https://luma.com/xuctyxnp",
+   "source": "Luma",
+   "type": "yarisma",
+   "organizer": "Personal",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/96/96cd53d6-3816-42e9-9662-51515da7cd36.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "id": "8a705bc13cf0"
+  },
+  {
    "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
    "url": "https://gnec-hackathon-2027-winter.devpost.com/",
    "source": "Devpost",
@@ -6097,6 +6135,25 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-16",
    "id": "a0591747e997"
+  },
+  {
+   "title": "Sell Me This Pen: The Fintech Hackathon",
+   "url": "https://luma.com/fintech-hack-nyc",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "localhost:nyc",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/hu/a7038407-0cf0-40d6-8e68-749f72cbe95a.webp",
+   "summary": "localhost:nyc",
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "id": "6c0159c2fc84"
   },
   {
    "title": "SVC Hackathon 2027",
