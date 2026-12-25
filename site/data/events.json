@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T11:02:11+00:00",
+ "updated_at": "2026-12-25T11:13:02+00:00",
  "count": 325,
  "sources": {
-  "Devpost": 155,
+  "Devpost": 154,
   "MLH": 24,
-  "Luma": 311,
+  "Luma": 321,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 2,
@@ -15,144 +15,6 @@
   "Sosyal (Serper)": 0
  },
  "events": [
-  {
-   "title": "CodeStorm Karachi - Hack Day 2026",
-   "url": "https://codestorm-karachi-hack-day.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "MLH",
-   "location": "Saylani IT Training",
-   "online": false,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-24",
-   "prize": "$100",
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/268/826/datas/medium_square.jpeg",
-   "summary": null,
-   "tags": [
-    "IoT",
-    "Enterprise",
-    "Fintech"
-   ],
-   "first_seen": "2026-12-23",
-   "id": "6c79e2bb00be"
-  },
-  {
-   "title": "Creators AI Winter Challenge ",
-   "url": "https://creators-ai-winter-challenge.devpost.com/",
-   "source": "Devpost",
-   "type": "yarisma",
-   "organizer": "Creators AI ",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-24",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Enterprise",
-    "Fintech",
-    "Productivity"
-   ],
-   "first_seen": "2026-12-16",
-   "id": "d405b9887ff2"
-  },
-  {
-   "title": "Dev Winter of Creativity",
-   "url": "https://devwoc.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "Hackspire AI",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-24",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Enterprise",
-    "Low/No Code",
-    "Productivity"
-   ],
-   "first_seen": "2026-12-16",
-   "id": "e5fb7c045dfe"
-  },
-  {
-   "title": "FRONTIER//26",
-   "url": "https://frontier26.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "LoveHack",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-24",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/855/318/datas/medium_square.jpg",
-   "summary": null,
-   "tags": [
-    "Machine Learning/AI",
-    "Beginner Friendly",
-    "Low/No Code"
-   ],
-   "first_seen": "2026-11-16",
-   "id": "74962583c1f7"
-  },
-  {
-   "title": "Inceptrix 3.0",
-   "url": "https://inceptrix-hackathon.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "Tech Council - Jain Univeristy",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-24",
-   "prize": "₹ 0",
-   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-   "summary": null,
-   "tags": [
-    "Beginner Friendly",
-    "Education",
-    "Web"
-   ],
-   "first_seen": "2026-11-05",
-   "id": "3cb246799bc4"
-  },
-  {
-   "title": "plus",
-   "url": "https://plus.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "plus mobile",
-   "location": "nigeria",
-   "online": false,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-24",
-   "prize": null,
-   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-   "summary": null,
-   "tags": [
-    "Communication",
-    "Databases",
-    "Web"
-   ],
-   "first_seen": "2026-12-19",
-   "id": "b2080a9033ae"
-  },
   {
    "title": "Christmas Build Cafe – Kiro Build Challenge",
    "url": "https://christmas-build-cafe-kiro.devpost.com/",
@@ -175,6 +37,52 @@
    ],
    "first_seen": "2026-12-19",
    "id": "68469fc54fb9"
+  },
+  {
+   "title": "Creators AI Winter Challenge ",
+   "url": "https://creators-ai-winter-challenge.devpost.com/",
+   "source": "Devpost",
+   "type": "yarisma",
+   "organizer": "Creators AI ",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2026-12-25",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Enterprise",
+    "Fintech",
+    "Productivity"
+   ],
+   "first_seen": "2026-12-16",
+   "id": "d405b9887ff2"
+  },
+  {
+   "title": "Dev Winter of Creativity",
+   "url": "https://devwoc.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "Hackspire AI",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2026-12-25",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Enterprise",
+    "Low/No Code",
+    "Productivity"
+   ],
+   "first_seen": "2026-12-16",
+   "id": "e5fb7c045dfe"
   },
   {
    "title": "MCA 2026 projects",
@@ -401,25 +309,6 @@
    "id": "e53bd7436837"
   },
   {
-   "title": "Goa AI Buildathon",
-   "url": "https://luma.com/pgo69q2c",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Panaji, India",
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/hc/9bce1b34-f4b8-41e7-9696-3bc7a31988c5.png",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-24",
-   "id": "7d31fab94ed7"
-  },
-  {
    "title": "Junior AI Game Jam",
    "url": "https://luma.com/rdlh42ff",
    "source": "Luma",
@@ -585,7 +474,7 @@
    "end": null,
    "deadline": "2026-12-27",
    "prize": null,
-   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/293/420/datas/medium_square.png",
    "summary": null,
    "tags": [
     "Beginner Friendly",
@@ -839,48 +728,6 @@
    "id": "c39c7f92c689"
   },
   {
-   "title": "HackTheFashion Global'26",
-   "url": "https://hackthefashion-global-26.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "AI SKILLS LAB KIET",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-31",
-   "prize": "$5,000",
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "AR/VR",
-    "Beginner Friendly",
-    "Machine Learning/AI"
-   ],
-   "first_seen": "2026-11-24",
-   "id": "f7e29c4c28bf"
-  },
-  {
-   "title": "YEAR END HACKATHON",
-   "url": "https://luma.com/t13vvf1n",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": null,
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-24",
-   "end": "2026-12-31",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-16.png",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-24",
-   "id": "436c3c82d304"
-  },
-  {
    "title": "Zyrelyx Global AI Hackathon",
    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
    "source": "Devpost",
@@ -1027,6 +874,29 @@
    "tags": [],
    "first_seen": "2026-12-22",
    "id": "f0cd5c8213d0"
+  },
+  {
+   "title": "VentureForge: Winter Break Startup Challenge",
+   "url": "https://ventureforge.devpost.com/",
+   "source": "Devpost",
+   "type": "yarisma",
+   "organizer": "GlobalInnovationLeague",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-03",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/293/380/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "Social Good"
+   ],
+   "first_seen": "2026-12-25",
+   "id": "5a94fc8b0dff"
   },
   {
    "title": "Interlake Programming Club 2026 Winter Hackathon",
@@ -1281,23 +1151,23 @@
    "id": "7287803abcd3"
   },
   {
-   "title": "AI for Good Hackathon 2026/27 – Finals",
-   "url": "https://luma.com/qq1ekqto",
+   "title": "\"Hack Your Reality\" PaXini TactileSensing Hackathon Final",
+   "url": "https://luma.com/f54nxmyy",
    "source": "Luma",
    "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Singapore",
+   "organizer": "CES X PaXini",
+   "location": "Room N103, Level 1, LVCC North Hall",
    "online": false,
    "turkey": false,
-   "start": "2027-01-09",
+   "start": "2027-01-08",
    "end": "2027-01-09",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/5h/060bd456-1ff0-480f-a307-94ef9588768e.png",
-   "summary": "Personal",
+   "image": "https://images.lumacdn.com/uploads/gf/a02e85ce-fb78-4452-ac92-383a6d49499e.png",
+   "summary": "CES X PaXini",
    "tags": [],
-   "first_seen": "2026-12-21",
-   "id": "c0a53ea82f54"
+   "first_seen": "2026-12-25",
+   "id": "a97fb9bd74c2"
   },
   {
    "title": "Agentic AI Hackathon 3.0",
@@ -1402,7 +1272,7 @@
    "source": "Luma",
    "type": "hackathon",
    "organizer": "SpaceXSI for Wuhan, China",
-   "location": "武汉，具体场地待定",
+   "location": "湖北省武汉市江岸区中信泰富滨江金融城中信泰富广场E座",
    "online": false,
    "turkey": false,
    "start": "2027-01-09",
@@ -1414,25 +1284,6 @@
    "tags": [],
    "first_seen": "2026-12-17",
    "id": "b5755444cd40"
-  },
-  {
-   "title": "Hackathon 5 @ Mobile Architecture Lab",
-   "url": "https://luma.com/4vkiyzyn",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Mobile Architecture Lab",
-   "location": "Paytm, Waterstones",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/o9/89d0f254-9190-40ce-8db2-85d48e65a0b2.png",
-   "summary": "Mobile Architecture Lab",
-   "tags": [],
-   "first_seen": "2026-12-14",
-   "id": "e16c03d15e70"
   },
   {
    "title": "Hackathon CentraleSupélec Metz",
@@ -1471,25 +1322,6 @@
    "tags": [],
    "first_seen": "2026-12-19",
    "id": "c5ee9716e365"
-  },
-  {
-   "title": "Vice City Global AI Hackathon",
-   "url": "https://luma.com/agentic-201b",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Agentic Day Calendar",
-   "location": "Miami, FL",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/api-uploads/v3/dd704995-0e4c-4661-a555-28dc04fb40dd.png",
-   "summary": "Agentic Day Calendar",
-   "tags": [],
-   "first_seen": "2026-12-24",
-   "id": "9d24894a5877"
   },
   {
    "title": "[MENTORS/JURY] Hackathon CentraleSupélec Paris-Saclay/Rennes/Metz",
@@ -2014,7 +1846,7 @@
    "start": null,
    "end": null,
    "deadline": "2027-01-14",
-   "prize": "$86,680",
+   "prize": null,
    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/007/datas/medium_square.png",
    "summary": null,
    "tags": [
@@ -2247,6 +2079,25 @@
    "id": "aa02cf97e6e7"
   },
   {
+   "title": "Synapse 2027 8-Hour Hackathon",
+   "url": "https://luma.com/pe7t23te",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Hack Briven",
+   "location": "Gurugram, India",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/b6/21a2b7f6-39c3-4a94-8a4f-70ebb15c01e8.png",
+   "summary": "Hack Briven",
+   "tags": [],
+   "first_seen": "2026-12-25",
+   "id": "a7d71caaa909"
+  },
+  {
    "title": "Yarının Teknoloji Liderleri Yarışması 2027 (Turkcell)",
    "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
    "source": "Web",
@@ -2416,6 +2267,25 @@
    "tags": [],
    "first_seen": "2026-11-20",
    "id": "df14aed9a523"
+  },
+  {
+   "title": "Open Terminal Bengaluru: Pre-Hackathon Workshop | Quad AI x ELECCIO",
+   "url": "https://luma.com/g95x09fh",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Bengaluru, India",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/99/bf2eae68-e8ac-459a-9d0b-bf796178914b.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-25",
+   "id": "0d8fa19677e7"
   },
   {
    "title": "Techacks 5.0",
@@ -2602,7 +2472,7 @@
    "start": null,
    "end": null,
    "deadline": "2027-01-17",
-   "prize": "$98,082",
+   "prize": "$98,382",
    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
    "summary": null,
    "tags": [
@@ -2854,7 +2724,7 @@
    "start": null,
    "end": null,
    "deadline": "2027-01-19",
-   "prize": "$5,660",
+   "prize": "$10,940",
    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/279/790/datas/medium_square.png",
    "summary": null,
    "tags": [
@@ -2944,6 +2814,29 @@
    "tags": [],
    "first_seen": "2026-12-18",
    "id": "f85df74fb433"
+  },
+  {
+   "title": "HackTheFashion Global'26",
+   "url": "https://hackthefashion-global-26.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "AI SKILLS LAB KIET",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-21",
+   "prize": "$5,000",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "first_seen": "2026-11-24",
+   "id": "f7e29c4c28bf"
   },
   {
    "title": "Cancer Pulse Hackathon",
@@ -3146,6 +3039,29 @@
    "tags": [],
    "first_seen": "2026-12-04",
    "id": "298f66e075ec"
+  },
+  {
+   "title": "CODE RED 5.0 Designathon ",
+   "url": "https://code-red-5-0-designathon-32467.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "Encode",
+   "location": "Jaipur",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-24",
+   "prize": "₹ 19,200,000",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/288/265/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Design",
+    "Music/Art"
+   ],
+   "first_seen": "2026-12-25",
+   "id": "b62ea05802a8"
   },
   {
    "title": "Deploy RL: Street Fighter Hackathon & Talent Draft",
@@ -3353,6 +3269,25 @@
    "tags": [],
    "first_seen": "2026-12-20",
    "id": "b4f2d396a753"
+  },
+  {
+   "title": "Volunteering: Cambridge's Largest AI Hackathon of 2027",
+   "url": "https://luma.com/yknoazai",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Hackbridge",
+   "location": "Cambridge, UK (venue TBC)",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/ou/dadebe8f-23e4-4ef3-88d8-0da2ccb0b243.png",
+   "summary": "Hackbridge",
+   "tags": [],
+   "first_seen": "2026-12-25",
+   "id": "38c20c32617c"
   },
   {
    "title": "Buildathon Paris by MongoDB & HYPE",
@@ -3681,23 +3616,23 @@
    "id": "641fdaf28dae"
   },
   {
-   "title": "BUILD YOUR 2027: NEW YEAR, NEW YOU — A Human Bloom Collective Buildathon × Game Lab × Community Social",
-   "url": "https://luma.com/p4cmwq3t",
+   "title": "ASU Video to Embodied AI Hackathon",
+   "url": "https://luma.com/asu-video-to-physical-ai-hackathon-jan-2027",
    "source": "Luma",
    "type": "hackathon",
-   "organizer": "Human Bloom Collective",
-   "location": "Chicago, IL",
+   "organizer": "Voxel51 Events",
+   "location": "Tempe, AZ",
    "online": false,
    "turkey": false,
    "start": "2027-01-30",
    "end": "2027-01-31",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/bb/6cc363a8-bfdb-48b3-a7de-659c389ca37f.jpg",
-   "summary": "Human Bloom Collective",
+   "image": "https://images.lumacdn.com/api-uploads/dx/7d12b292-f6fd-48c8-870b-cdb2ecbe8672.png",
+   "summary": "Voxel51 Events",
    "tags": [],
-   "first_seen": "2026-12-14",
-   "id": "9f7d81ca19f4"
+   "first_seen": "2026-12-25",
+   "id": "cc2e3333286b"
   },
   {
    "title": "Bay Area Hackathon | UC Berkeley X PM Club",
@@ -3740,6 +3675,25 @@
    ],
    "first_seen": "2026-12-16",
    "id": "cf5193773c39"
+  },
+  {
+   "title": "Buildathon #04: Build an Agent That Turns Demos Into Portfolios | Virtual AI House",
+   "url": "https://luma.com/cezr0s8i",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "AI House",
+   "location": null,
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-22.png",
+   "summary": "AI House",
+   "tags": [],
+   "first_seen": "2026-12-25",
+   "id": "8ead678e8b99"
   },
   {
    "title": "Delta Build - Hackathon",
@@ -3819,6 +3773,25 @@
    "tags": [],
    "first_seen": "2026-11-27",
    "id": "4ef5f6deff35"
+  },
+  {
+   "title": "Global Game Jam 2027",
+   "url": "https://luma.com/h6za9mtn",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Cluj-Napoca, Romania",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/c9/cd2a1475-407a-46e6-a953-be6829e607bf.png",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-25",
+   "id": "b4cd4da91b5d"
   },
   {
    "title": "HACKATON 2027",
@@ -3903,25 +3876,6 @@
    ],
    "first_seen": "2026-12-10",
    "id": "8ce33f416d35"
-  },
-  {
-   "title": "India 2047 Hackathon",
-   "url": "https://luma.com/2ujsrnzg",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Uncookedjobs",
-   "location": "Mumbai, India",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/bw/a15abe2f-3fb4-44fc-9bf5-c2b98ca444c6.gif",
-   "summary": "Uncookedjobs",
-   "tags": [],
-   "first_seen": "2026-12-21",
-   "id": "27efa7ca211a"
   },
   {
    "title": "NSH @RPI 2027",
@@ -4187,6 +4141,29 @@
    ],
    "first_seen": "2026-10-30",
    "id": "55fcafbec5a1"
+  },
+  {
+   "title": "Playzy Games Hackathon",
+   "url": "https://playzy-games-hackathon.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "Playzy",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-04",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/290/554/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Gaming",
+    "Web"
+   ],
+   "first_seen": "2026-12-25",
+   "id": "55513223960e"
   },
   {
    "title": "Decisions Modeling for Greater Philadelphia",
@@ -4544,6 +4521,25 @@
    "tags": [],
    "first_seen": "2026-11-28",
    "id": "7ed8d8a23ee4"
+  },
+  {
+   "title": "Cyber Defense Hackathon Tokyo – サイバー防御ハッカソン",
+   "url": "https://luma.com/9mmgtewe",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "+81Builders",
+   "location": "Shibuya, Japan",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/02/d9900bba-9925-4b71-a49d-b26fb1f15d24.png",
+   "summary": "+81Builders",
+   "tags": [],
+   "first_seen": "2026-12-25",
+   "id": "6c9bd6b41acb"
   },
   {
    "title": "Hack Day Kochi Community Game Jam",
@@ -6541,7 +6537,7 @@
    "end": "2027-05-10",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/gallery-images/0q/dc4d816d-f355-4170-8028-69ce9bc4ad31.png",
+   "image": "https://images.lumacdn.com/uploads/wd/15306924-7b3b-4b5b-82bc-12d24c9c4742.png",
    "summary": "Personal",
    "tags": [],
    "first_seen": "2026-12-13",
@@ -6606,8 +6602,8 @@
    "summary": null,
    "tags": [
     "Health",
-    "Machine Learning/AI",
-    "Web"
+    "Beginner Friendly",
+    "Low/No Code"
    ],
    "first_seen": "2026-12-21",
    "id": "b807803e4669"
