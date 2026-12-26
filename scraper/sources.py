@@ -308,6 +308,7 @@ ANBEAN_PAGES = {
     "yarisma/": "yarisma",
 }
 NOT_A_COMPETITION = re.compile(r"eğitim|bootcamp|zirve|summit|program\b|programı|kulübü\b", re.I)
+ANBEAN_CLOSED = re.compile(r"kayıt\s+dönemi\s+sona\s+ermiş", re.I)
 
 
 def anbean() -> list[Event]:
@@ -334,6 +335,9 @@ def _anbean_cards(soup: BeautifulSoup, category: str | None, seen: set[str]) -> 
         kind = detect_type(title, typ_text) or category
         if not kind or (NOT_A_COMPETITION.search(title) and not detect_type(title)):
             continue
+        button = card.select_one("button.btn-primary--passive")
+        if button and "Tamamlandı" in button.get_text():
+            continue
         dates = {}
         for item in card.select(".mini-eventCard-dateItem"):
             spans = [s.get_text(strip=True) for s in item.find_all("span")]
@@ -348,7 +352,7 @@ def _anbean_cards(soup: BeautifulSoup, category: str | None, seen: set[str]) -> 
         if url in seen:
             continue
         seen.add(url)
-        out.append(verify_deadline(Event(
+        e = _anbean_verify(Event(
             title=title,
             url=url,
             source="Anbean Kampüs",
@@ -357,11 +361,43 @@ def _anbean_cards(soup: BeautifulSoup, category: str | None, seen: set[str]) -> 
             turkey=True,
             start=iso(parse_tr_date(dates.get("Başlangıç Tarihi"))),
             end=iso(parse_tr_date(dates.get("Bitiş Tarihi"))),
-            deadline=iso(parse_tr_date(dates.get("Son Başvuru"))),
+            deadline=iso(parse_tr_date(dates.get("Son Başvuru") or dates.get("Son Kayıt"))),
             image=img.get("src") if img else None,
             summary=desc.get_text(strip=True) if desc else None,
-        )))
+        ))
+        if e:
+            out.append(e)
     return out
+
+
+def _anbean_verify(e: Event) -> Event | None:
+    """Confirm a card on its detail page; None if registration is closed.
+
+    Cards show dates without a year, so an event from a past year looks like an upcoming
+    one. The info box on the detail page has the full dates. Only that box is read: the
+    rest of the page has year-less timelines and the dates of other, related events.
+    """
+    try:
+        soup = BeautifulSoup(get(e.url).text, "html.parser")
+    except Exception as err:
+        print(f"  anbean {e.url}: {err}")
+        soup = None
+    if soup:
+        if ANBEAN_CLOSED.search(soup.get_text(" ", strip=True)):
+            return None
+        for box in soup.select(".eventDetail-rs-ie-rightWrapper"):
+            label, *values = [s.get_text(" ", strip=True) for s in box.find_all("span")] or [""]
+            found = [iso(d) for v in values if (d := parse_tr_date(v))]
+            if not found:
+                continue
+            if "Bitiş Tarih" in label:
+                e.start, e.end = found[0], found[-1]
+            elif re.match(r"Son (Başvuru|Kayıt)", label):
+                e.deadline = found[0]
+    # Nobody can apply after the event is over, so a later deadline is a wrong guess.
+    if e.deadline and e.end and e.deadline > e.end:
+        e.deadline = e.end
+    return e
 
 
 def teknofest() -> list[Event]:
