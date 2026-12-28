@@ -181,6 +181,32 @@
    "online": true,
    "turkey": false,
    "summary": "Kaggle üzerinde online veri bilimi yarışması; katılım 6 Ocak, son gönderim 13 Ocak 2027."
+  },
+  {
+   "title": "Apple Swift Student Challenge 2027",
+   "url": "https://www.bilimsenligi.com/2027-yapay-zeka-ve-yazilim-yarismalari-basvuru-rehberi.html",
+   "platform": "Web",
+   "type": "yarisma",
+   "organizer": "Apple",
+   "deadline": "2027-02-28",
+   "event_date": null,
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "summary": "Öğrencilere açık Swift uygulama yarışması; başvurular 8 Şubat 2027'de açılıp 28 Şubat 2027'de (TSİ 1 Mart 10.59) kapanıyor."
+  },
+  {
+   "title": "GreHackathon 2027",
+   "url": "https://www.universityofgalway.ie/ideaslab/newsevents/grehackathon-2027-bratislava---applications-open.html",
+   "platform": "Üniversite",
+   "type": "hackathon",
+   "organizer": null,
+   "deadline": null,
+   "event_date": "2027-02-25",
+   "location": "Bratislava",
+   "online": false,
+   "turkey": false,
+   "summary": "25-28 Şubat 2027'de Bratislava'da yapılacak dört günlük, yüz yüze sürdürülebilirlik hackathonu; başvurular açık."
   }
  ]
 }

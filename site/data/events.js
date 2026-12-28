@@ -1,135 +1,20 @@
 window.HACKRADAR_DATA = {
- "updated_at": "2026-12-27T10:47:37+00:00",
- "count": 319,
+ "updated_at": "2026-12-28T09:16:12+00:00",
+ "count": 314,
  "sources": {
   "Devpost": 145,
   "MLH": 24,
-  "Luma": 332,
+  "Luma": 253,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 2,
   "Anbean Kampüs": 34,
   "TEKNOFEST": 4,
   "Kaggle": 0,
-  "Sosyal (Claude Code)": 14,
+  "Sosyal (Claude Code)": 16,
   "Sosyal (Serper)": 0
  },
  "events": [
-  {
-   "title": "Dev Winter of Creativity",
-   "url": "https://devwoc.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "Hackspire AI",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-27",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Enterprise",
-    "Low/No Code",
-    "Productivity"
-   ],
-   "first_seen": "2026-12-16",
-   "id": "e5fb7c045dfe"
-  },
-  {
-   "title": "ForgeHacks December 2026",
-   "url": "https://forgehacks-december-2026.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "ForgeHacks",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-27",
-   "prize": "$33,001",
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Social Good"
-   ],
-   "first_seen": "2026-12-05",
-   "id": "9da2ec49f611"
-  },
-  {
-   "title": "Global Mathematical Modeling & Innovation Challenge",
-   "url": "https://gil-math-modeling.devpost.com/",
-   "source": "Devpost",
-   "type": "yarisma",
-   "organizer": "GlobalInnovationLeague",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-27",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/293/420/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Beginner Friendly",
-    "Education",
-    "Low/No Code"
-   ],
-   "first_seen": "2026-12-20",
-   "id": "ea7195b8d09e"
-  },
-  {
-   "title": "NeuroAI Hackathon",
-   "url": "https://neuroai-hackathon.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "NeuroAI Initiative",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-27",
-   "prize": "$50",
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/171/744/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Machine Learning/AI",
-    "Mobile",
-    "Web"
-   ],
-   "first_seen": "2026-12-12",
-   "id": "8aaba1fca49b"
-  },
-  {
-   "title": "checkpoint x lineage — unfinished business",
-   "url": "https://checkpoint-x-lineage.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "Checkpoint",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-27",
-   "prize": "$25,563",
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/192/666/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Open Ended"
-   ],
-   "first_seen": "2026-12-14",
-   "id": "c53eec6c76c1"
-  },
   {
    "title": "Agora Edtech Sprint (HCM)",
    "url": "https://agora-edtech-sprint-hcm.devpost.com/",
@@ -152,6 +37,29 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-13",
    "id": "96778da1340d"
+  },
+  {
+   "title": "Dev Winter of Creativity",
+   "url": "https://devwoc.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "Hackspire AI",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2026-12-28",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Enterprise",
+    "Low/No Code",
+    "Productivity"
+   ],
+   "first_seen": "2026-12-16",
+   "id": "e5fb7c045dfe"
   },
   {
    "title": "Silicon Valley Buildathon",
@@ -548,7 +456,7 @@ window.HACKRADAR_DATA = {
    "start": null,
    "end": null,
    "deadline": "2027-01-03",
-   "prize": "$CAD 1,540",
+   "prize": "$CAD 1,900",
    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/890/449/datas/medium_square.png",
    "summary": null,
    "tags": [
@@ -706,7 +614,7 @@ window.HACKRADAR_DATA = {
    "end": "2027-01-06",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/yi/f311e2e0-39b3-4203-ab53-7506ae2f2c79.jpg",
+   "image": "https://images.lumacdn.com/uploads/8z/e94fb0cf-398c-4f8f-8450-843bbe271545.jpg",
    "summary": "8x",
    "tags": [],
    "first_seen": "2026-12-24",
@@ -833,29 +741,6 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-05",
    "id": "118e066358b5"
-  },
-  {
-   "title": "MOROCCO DEV CHALLENGE 2027",
-   "url": "https://morocco-dev-challenge-2027.devpost.com/",
-   "source": "Devpost",
-   "type": "yarisma",
-   "organizer": "Independent Student Organizer",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2027-01-08",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/056/467/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Beginner Friendly",
-    "Web",
-    "Design"
-   ],
-   "first_seen": "2026-12-02",
-   "id": "7287803abcd3"
   },
   {
    "title": "\"Hack Your Reality\" PaXini TactileSensing Hackathon Final",
@@ -1130,6 +1015,25 @@ window.HACKRADAR_DATA = {
    "id": "f750842a7d57"
   },
   {
+   "title": "Beyond the Backend – A Dedicated Developer Hackathon",
+   "url": "https://luma.com/k8ti6zhi",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "EtriqAI Developers",
+   "location": "Plot No. 1, Udyog Vihar Phase I (HARTRON Campus - NASSCOM Office), Dundahera Village, Sector 20, Gurugram, Haryana 122016",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/sr/2bc02c35-4376-4d70-a336-e6d043f719e7.png",
+   "summary": "EtriqAI Developers",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "a3c812221846"
+  },
+  {
    "title": "DeFy'27",
    "url": "https://defy-27.devpost.com/",
    "source": "Devpost",
@@ -1295,24 +1199,26 @@ window.HACKRADAR_DATA = {
   },
   {
    "title": "SheHacks+ 11",
-   "url": "https://www.shehacks.ca/",
-   "source": "MLH",
+   "url": "https://shehacks11.devpost.com/",
+   "source": "Devpost",
    "type": "hackathon",
-   "organizer": null,
-   "location": "London, Ontario",
+   "organizer": "MLH",
+   "location": "Physics and Astronomy Building (PAB) ",
    "online": false,
    "turkey": false,
-   "start": "2027-01-08",
-   "end": "2027-01-10",
-   "deadline": null,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-10",
    "prize": null,
-   "image": "https://mlhusercontent.com/backgrounds/events/01a21426-826c-bf81-ff88-7a006e9b89bf/shehacks-11_961ba6889e65_medium.png",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/290/154/datas/medium_square.png",
    "summary": null,
    "tags": [
-    "Diversity"
+    "Beginner Friendly",
+    "Open Ended",
+    "Education"
    ],
-   "first_seen": "2026-11-26",
-   "id": "2fa6deb6d6a1"
+   "first_seen": "2026-12-28",
+   "id": "d0c26425ca49"
   },
   {
    "title": "Su Altı Roket Yarışması",
@@ -1450,29 +1356,6 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-12-23",
    "id": "e92982b13445"
-  },
-  {
-   "title": "CSAIC Hack-AI-Thon",
-   "url": "https://csaic-hackaithon.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "Computer Science and AI Circle @ IISH",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2027-01-11",
-   "prize": "₹ 0",
-   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-   "summary": null,
-   "tags": [
-    "Education",
-    "Machine Learning/AI",
-    "Social Good"
-   ],
-   "first_seen": "2026-11-12",
-   "id": "ca07bb36ea64"
   },
   {
    "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 -- Miami",
@@ -2727,6 +2610,29 @@ window.HACKRADAR_DATA = {
    "id": "172fa929ac04"
   },
   {
+   "title": "BrewHacks 2027",
+   "url": "https://brewhacks-2027.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "COFFEE at UC Davis",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-23",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/278/888/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "IoT"
+   ],
+   "first_seen": "2026-12-28",
+   "id": "c13906990c1a"
+  },
+  {
    "title": "SHOWDOWNN Hackathon",
    "url": "https://luma.com/a79kb4my",
    "source": "Luma",
@@ -2832,6 +2738,29 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-25",
    "id": "b62ea05802a8"
+  },
+  {
+   "title": "CSAIC Hack-AI-Thon",
+   "url": "https://csaic-hackaithon.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "Computer Science and AI Circle @ IISH",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-24",
+   "prize": "₹ 0",
+   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+   "summary": null,
+   "tags": [
+    "Education",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "first_seen": "2026-11-12",
+   "id": "ca07bb36ea64"
   },
   {
    "title": "Deploy RL: Street Fighter Hackathon & Talent Draft",
@@ -3365,6 +3294,29 @@ window.HACKRADAR_DATA = {
    "id": "844b44deea9c"
   },
   {
+   "title": "MOROCCO DEV CHALLENGE 2027",
+   "url": "https://morocco-dev-challenge-2027.devpost.com/",
+   "source": "Devpost",
+   "type": "yarisma",
+   "organizer": "Independent Student Organizer",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-30",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/056/467/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Web",
+    "Design"
+   ],
+   "first_seen": "2026-12-02",
+   "id": "7287803abcd3"
+  },
+  {
    "title": "VisionHacks",
    "url": "https://visionhacks.devpost.com/",
    "source": "Devpost",
@@ -3811,25 +3763,6 @@ window.HACKRADAR_DATA = {
    "id": "5c3849a344a9"
   },
   {
-   "title": "USS Hornet Defense Tech Hackathon",
-   "url": "https://luma.com/deep-l8ri",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Deep Tech Week",
-   "location": "Alameda, CA",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-30",
-   "end": "2027-02-01",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/event-covers/6i/83480568-311e-4b83-9695-9e7c38aa7ed0",
-   "summary": "Deep Tech Week",
-   "tags": [],
-   "first_seen": "2026-12-27",
-   "id": "ed3f222c6ce5"
-  },
-  {
    "title": "hack55",
    "url": "https://hack55.devpost.com/",
    "source": "Devpost",
@@ -3850,25 +3783,6 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-04",
    "id": "502e103a2d08"
-  },
-  {
-   "title": "Merch Hackathon",
-   "url": "https://luma.com/dnug2y60",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Catalyst Calendar",
-   "location": "Dublin, Ireland",
-   "online": false,
-   "turkey": false,
-   "start": "2027-02-03",
-   "end": "2027-02-03",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.unsplash.com/photo-1714070700737-24acfe6b957c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxfHxtZXJjaHxlbnwxfHx8fDE3OTY5MTQxMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-   "summary": "Catalyst Calendar",
-   "tags": [],
-   "first_seen": "2026-12-27",
-   "id": "2e61c9a2e94e"
   },
   {
    "title": "HackTitan",
@@ -3999,6 +3913,29 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-02",
    "id": "70740da5e7f7"
+  },
+  {
+   "title": "Hack McWiCS 2027",
+   "url": "https://hack-mcwics-2027.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "McWiCS",
+   "location": "L.M. Trottier Building",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-07",
+   "prize": "$CAD 800",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/075/475/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Design",
+    "Open Ended"
+   ],
+   "first_seen": "2026-12-28",
+   "id": "d5e477fa1349"
   },
   {
    "title": "HackVA",
@@ -4752,6 +4689,25 @@ window.HACKRADAR_DATA = {
    "id": "c0c6e68d53a8"
   },
   {
+   "title": "GreHackathon 2027",
+   "url": "https://www.universityofgalway.ie/ideaslab/newsevents/grehackathon-2027-bratislava---applications-open.html",
+   "source": "Üniversite",
+   "type": "hackathon",
+   "organizer": null,
+   "location": "Bratislava",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-25",
+   "end": null,
+   "deadline": null,
+   "prize": null,
+   "image": null,
+   "summary": "25-28 Şubat 2027'de Bratislava'da yapılacak dört günlük, yüz yüze sürdürülebilirlik hackathonu; başvurular açık.",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "b84feeffd35f"
+  },
+  {
    "title": "Live Pitch Contest",
    "url": "https://luma.com/nbtm9787",
    "source": "Luma",
@@ -4809,25 +4765,6 @@ window.HACKRADAR_DATA = {
    "id": "74624eb73dfe"
   },
   {
-   "title": "Agents & APIs Hackathon London - Postman x Claude",
-   "url": "https://luma.com/anthropic-postman-LDN-hack",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Postman Developer Events",
-   "location": "London, United Kingdom",
-   "online": false,
-   "turkey": false,
-   "start": "2027-02-27",
-   "end": "2027-02-27",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/om/99e0d820-2a53-470d-a098-d185a07ee578.png",
-   "summary": "Postman Developer Events",
-   "tags": [],
-   "first_seen": "2026-12-20",
-   "id": "060ab8485a06"
-  },
-  {
    "title": "Claude Costa Rica · Hackathon: construya en un día",
    "url": "https://luma.com/l6v482kg",
    "source": "Luma",
@@ -4845,6 +4782,29 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-12-08",
    "id": "22accf5fc79d"
+  },
+  {
+   "title": "Devsprint",
+   "url": "https://devsprint.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "devharbour",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-27",
+   "prize": "₹ 0",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/325/470/datas/medium_square.jpeg",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Web"
+   ],
+   "first_seen": "2026-12-28",
+   "id": "334f2668fb33"
   },
   {
    "title": "FISHPOSSIBLE - The TinyFish Hackathon",
@@ -4908,6 +4868,25 @@ window.HACKRADAR_DATA = {
    "id": "1c406e254a11"
   },
   {
+   "title": "Apple Swift Student Challenge 2027",
+   "url": "https://www.bilimsenligi.com/2027-yapay-zeka-ve-yazilim-yarismalari-basvuru-rehberi.html",
+   "source": "Web",
+   "type": "yarisma",
+   "organizer": "Apple",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-28",
+   "prize": null,
+   "image": null,
+   "summary": "Öğrencilere açık Swift uygulama yarışması; başvurular 8 Şubat 2027'de açılıp 28 Şubat 2027'de (TSİ 1 Mart 10.59) kapanıyor.",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "0fe26645150e"
+  },
+  {
    "title": "Forgehacks",
    "url": "https://forgehacks-biztech.devpost.com/",
    "source": "Devpost",
@@ -4948,25 +4927,6 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-11-17",
    "id": "07780c737c78"
-  },
-  {
-   "title": "Hack-Nation 8th Global AI Hackathon · Stockholm",
-   "url": "https://luma.com/shr768sh",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Hack-Nation's Global AI Hackathons",
-   "location": "Huddinge, Sweden",
-   "online": false,
-   "turkey": false,
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/c5/e2ad56c0-1bf0-4901-850f-20658771dc64.png",
-   "summary": "Hack-Nation's Global AI Hackathons",
-   "tags": [],
-   "first_seen": "2026-12-23",
-   "id": "0a6a33257d0e"
   },
   {
    "title": "HackTCNJ 2027",
@@ -5661,25 +5621,6 @@ window.HACKRADAR_DATA = {
    "id": "423ea987ec9a"
   },
   {
-   "title": "NYU Startup Pitch Competition (Hosted by Hunting Unicorns)",
-   "url": "https://luma.com/xuctyxnp",
-   "source": "Luma",
-   "type": "yarisma",
-   "organizer": "Personal",
-   "location": "New York, NY",
-   "online": false,
-   "turkey": false,
-   "start": "2027-03-25",
-   "end": "2027-03-25",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/96/96cd53d6-3816-42e9-9662-51515da7cd36.jpg",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-21",
-   "id": "8a705bc13cf0"
-  },
-  {
    "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
    "url": "https://gnec-hackathon-2027-winter.devpost.com/",
    "source": "Devpost",
@@ -6293,25 +6234,6 @@ window.HACKRADAR_DATA = {
    "id": "b696753d72f9"
   },
   {
-   "title": "Business Buildathon",
-   "url": "https://luma.com/2almzv5x",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "HankAI Events",
-   "location": "Helsinki, Finland",
-   "online": false,
-   "turkey": false,
-   "start": "2027-04-24",
-   "end": "2027-04-25",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/oc/cc789bf2-5908-49a7-a592-090eeeecea94.png",
-   "summary": "HankAI Events",
-   "tags": [],
-   "first_seen": "2026-10-30",
-   "id": "ceb72008af26"
-  },
-  {
    "title": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
    "url": "https://ss-hacker-team-2-0.devpost.com/",
    "source": "Devpost",
@@ -6333,25 +6255,6 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-16",
    "id": "a0591747e997"
-  },
-  {
-   "title": "Sell Me This Pen: The Fintech Hackathon",
-   "url": "https://luma.com/fintech-hack-nyc",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "localhost:nyc",
-   "location": "New York, NY",
-   "online": false,
-   "turkey": false,
-   "start": "2027-05-01",
-   "end": "2027-05-01",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/hu/a7038407-0cf0-40d6-8e68-749f72cbe95a.webp",
-   "summary": "localhost:nyc",
-   "tags": [],
-   "first_seen": "2026-12-27",
-   "id": "6c0159c2fc84"
   },
   {
    "title": "SVC Hackathon 2027",
