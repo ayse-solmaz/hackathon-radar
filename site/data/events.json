@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T09:16:58+00:00",
- "count": 315,
+ "updated_at": "2026-12-28T12:37:56+00:00",
+ "count": 320,
  "sources": {
-  "Devpost": 145,
+  "Devpost": 146,
   "MLH": 24,
   "Luma": 330,
   "Coderspace": 1,
@@ -718,6 +718,29 @@
    "tags": [],
    "first_seen": "2026-12-21",
    "id": "270f7a5c891a"
+  },
+  {
+   "title": "CODE-A-THON 2.0",
+   "url": "https://code-a-thon-2-0.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "Knowledge Institute of Technology",
+   "location": "Knowledge Institute of Technology (KIOT)",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-07",
+   "prize": "₹ 0",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/317/398/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Web"
+   ],
+   "first_seen": "2026-12-28",
+   "id": "b1de23bf3579"
   },
   {
    "title": "Interloop AI Hackathon",
@@ -1682,6 +1705,25 @@
    "tags": [],
    "first_seen": "2026-12-14",
    "id": "e66d027e50af"
+  },
+  {
+   "title": "ShipIt 2027 — Build & Launch Hackathon",
+   "url": "https://luma.com/kw7wsqax",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Berkeley, CA",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-10",
+   "end": "2027-01-15",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-12.png",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "6aebb0993dae"
   },
   {
    "title": "Steel City Codes Healthcare Hackathon",
@@ -3134,25 +3176,6 @@
    "id": "1aad144dd627"
   },
   {
-   "title": "Ground Truth AI Hackathon",
-   "url": "https://luma.com/4fypk8eq",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Kampala, Uganda",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-28",
-   "end": "2027-01-28",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/uk/70dbc5fc-fa8b-4d7b-800c-9b109ecefecc.jpg",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-20",
-   "id": "6065ddd827bf"
-  },
-  {
    "title": "Buildathon Stockholm by MongoDB & HYPE",
    "url": "https://luma.com/buildathonstockholm",
    "source": "Luma",
@@ -3763,6 +3786,25 @@
    "id": "5c3849a344a9"
   },
   {
+   "title": "USS Hornet Defense Tech Hackathon",
+   "url": "https://luma.com/deep-l8ri",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Deep Tech Week",
+   "location": "Alameda, CA",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-30",
+   "end": "2027-02-01",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/event-covers/6i/83480568-311e-4b83-9695-9e7c38aa7ed0",
+   "summary": "Deep Tech Week",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "ed3f222c6ce5"
+  },
+  {
    "title": "hack55",
    "url": "https://hack55.devpost.com/",
    "source": "Devpost",
@@ -3957,6 +3999,25 @@
    ],
    "first_seen": "2026-11-11",
    "id": "434bc26e002d"
+  },
+  {
+   "title": "Imperial AI Ventures Hackathon 2027",
+   "url": "https://luma.com/zvpq24ow",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Queen's Tower Rooms, South Kensington Campus, Exhibition Road, London SW7 2AZ",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/jd/675b712f-c6dc-4975-9beb-cad650cf8ea6.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "8e5d858152fc"
   },
   {
    "title": "SpartaHack 12",
@@ -4927,6 +4988,25 @@
    "tags": [],
    "first_seen": "2026-11-17",
    "id": "07780c737c78"
+  },
+  {
+   "title": "Hack-Nation 8th Global AI Hackathon · Stockholm",
+   "url": "https://luma.com/shr768sh",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Hack-Nation's Global AI Hackathons",
+   "location": "Huddinge, Sweden",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/c5/e2ad56c0-1bf0-4901-850f-20658771dc64.png",
+   "summary": "Hack-Nation's Global AI Hackathons",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "0a6a33257d0e"
   },
   {
    "title": "HackTCNJ 2027",
@@ -6251,6 +6331,25 @@
    ],
    "first_seen": "2026-10-30",
    "id": "b696753d72f9"
+  },
+  {
+   "title": "Business Buildathon",
+   "url": "https://luma.com/2almzv5x",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "HankAI Events",
+   "location": "Helsinki, Finland",
+   "online": false,
+   "turkey": false,
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/oc/cc789bf2-5908-49a7-a592-090eeeecea94.png",
+   "summary": "HankAI Events",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "ceb72008af26"
   },
   {
    "title": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
