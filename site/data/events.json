@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T09:16:12+00:00",
- "count": 314,
+ "updated_at": "2026-12-28T09:16:58+00:00",
+ "count": 315,
  "sources": {
   "Devpost": 145,
   "MLH": 24,
-  "Luma": 253,
+  "Luma": 330,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 2,
@@ -5619,6 +5619,25 @@
    "tags": [],
    "first_seen": "2026-12-27",
    "id": "423ea987ec9a"
+  },
+  {
+   "title": "NYU Startup Pitch Competition (Hosted by Hunting Unicorns)",
+   "url": "https://luma.com/xuctyxnp",
+   "source": "Luma",
+   "type": "yarisma",
+   "organizer": "Personal",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/96/96cd53d6-3816-42e9-9662-51515da7cd36.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "id": "8a705bc13cf0"
   },
   {
    "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
