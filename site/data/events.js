@@ -1,10 +1,10 @@
 window.HACKRADAR_DATA = {
- "updated_at": "2026-12-29T11:48:42+00:00",
- "count": 323,
+ "updated_at": "2026-12-30T11:25:01+00:00",
+ "count": 324,
  "sources": {
-  "Devpost": 145,
+  "Devpost": 146,
   "MLH": 24,
-  "Luma": 336,
+  "Luma": 341,
   "Coderspace": 1,
   "Techcareer": 0,
   "Youthall": 2,
@@ -15,48 +15,6 @@ window.HACKRADAR_DATA = {
   "Sosyal (Serper)": 0
  },
  "events": [
-  {
-   "title": "Dev Winter of Creativity",
-   "url": "https://devwoc.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "Hackspire AI",
-   "location": "Online",
-   "online": true,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2026-12-29",
-   "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
-   "summary": null,
-   "tags": [
-    "Enterprise",
-    "Low/No Code",
-    "Productivity"
-   ],
-   "first_seen": "2026-12-16",
-   "id": "e5fb7c045dfe"
-  },
-  {
-   "title": "PhysiBee 🐝 Live Physics Quiz Competition",
-   "url": "https://luma.com/xfbs6nbu",
-   "source": "Luma",
-   "type": "yarisma",
-   "organizer": "EPS Young Minds – Zewail City",
-   "location": "First 6th of October, Egypt",
-   "online": false,
-   "turkey": false,
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/api-uploads/5w/a315a162-9ccb-420c-9ae7-7cf4da297bb1.png",
-   "summary": "EPS Young Minds – Zewail City",
-   "tags": [],
-   "first_seen": "2026-12-26",
-   "id": "c9e4a4c51b3d"
-  },
   {
    "title": "CrackleHacks",
    "url": "https://cracklehacks.devpost.com/",
@@ -81,11 +39,11 @@ window.HACKRADAR_DATA = {
    "id": "6aaf1dc4e1c9"
   },
   {
-   "title": "NeuroQuest - Exploring the Science of the Mind",
-   "url": "https://neuro-quest.devpost.com/",
+   "title": "Dev Winter of Creativity",
+   "url": "https://devwoc.devpost.com/",
    "source": "Devpost",
    "type": "hackathon",
-   "organizer": "GlobalInnovationLeague",
+   "organizer": "Hackspire AI",
    "location": "Online",
    "online": true,
    "turkey": false,
@@ -93,15 +51,15 @@ window.HACKRADAR_DATA = {
    "end": null,
    "deadline": "2026-12-30",
    "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/307/datas/medium_square.png",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
    "summary": null,
    "tags": [
-    "Beginner Friendly",
-    "Health",
-    "Machine Learning/AI"
+    "Enterprise",
+    "Low/No Code",
+    "Productivity"
    ],
-   "first_seen": "2026-12-05",
-   "id": "57391b43c47a"
+   "first_seen": "2026-12-16",
+   "id": "e5fb7c045dfe"
   },
   {
    "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
@@ -275,6 +233,29 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-10-30",
    "id": "d14d30d800a0"
+  },
+  {
+   "title": "BeyondTomorrow Summit",
+   "url": "https://beyondtomorrow-summit.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "beyond Tomorrow Summit",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-03",
+   "prize": "$1,750",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/335/171/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Enterprise",
+    "Fintech",
+    "Health"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "f26c611ff58c"
   },
   {
    "title": "Codex Community Hackathon – Ankara",
@@ -667,7 +648,7 @@ window.HACKRADAR_DATA = {
    "end": "2027-01-09",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/sw/1a3afd2b-b0c0-4552-820f-a47e0ca2d0c5.png",
+   "image": "https://images.lumacdn.com/uploads/dc/78e8818f-db61-4ce8-a7ef-ab07312a331e.png",
    "summary": "Devnovate",
    "tags": [],
    "first_seen": "2026-12-16",
@@ -712,6 +693,25 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-22",
    "id": "0b832376077c"
+  },
+  {
+   "title": "Debouya Hack - Carribbean Hackathon",
+   "url": "https://luma.com/fog0566o",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Personal",
+   "location": "Baie-Mahault, Guadeloupe",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/9m/f4076e96-5044-4e74-a7a3-12cccacc35dd.jpg",
+   "summary": "Personal",
+   "tags": [],
+   "first_seen": "2026-12-30",
+   "id": "f5663d929268"
   },
   {
    "title": "ELM Hackathon",
@@ -1735,25 +1735,6 @@ window.HACKRADAR_DATA = {
    "id": "45ac079a5998"
   },
   {
-   "title": "Applied AI Hackathon",
-   "url": "https://luma.com/mistral-jqs5",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Mistral Events",
-   "location": "Paris, France",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/4c/5a949e78-ca32-4004-9e57-a2219bc13f8f.png",
-   "summary": "Mistral Events",
-   "tags": [],
-   "first_seen": "2026-12-02",
-   "id": "dd743ac6804c"
-  },
-  {
    "title": "Boundless : An AI Powered Case Competition",
    "url": "https://luma.com/490bo3fj",
    "source": "Luma",
@@ -1823,7 +1804,7 @@ window.HACKRADAR_DATA = {
    "end": "2027-01-16",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/fn/047d9541-6877-4b93-aeba-c2d003cf8021.jpg",
+   "image": "https://images.lumacdn.com/uploads/dj/f8766846-8800-4e33-a64a-942eacf242e9.png",
    "summary": "localhost:nyc",
    "tags": [],
    "first_seen": "2026-12-20",
@@ -1847,6 +1828,25 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-12-12",
    "id": "732d62162c36"
+  },
+  {
+   "title": "Hackathon de IA aplicada al taller de motos",
+   "url": "https://luma.com/si9gzd5z",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Cuimo",
+   "location": "Móstoles, Spain",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/8x/e081ceb7-a1c0-40cb-abae-753e896a11c4.jpg",
+   "summary": "Cuimo",
+   "tags": [],
+   "first_seen": "2026-12-30",
+   "id": "51b541c33020"
   },
   {
    "title": "House London! #4 | Data Hackathon",
@@ -2367,7 +2367,7 @@ window.HACKRADAR_DATA = {
    "start": null,
    "end": null,
    "deadline": "2027-01-19",
-   "prize": "$67,391",
+   "prize": "$68,651",
    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/279/790/datas/medium_square.png",
    "summary": null,
    "tags": [
@@ -2795,29 +2795,6 @@ window.HACKRADAR_DATA = {
    "id": "40e181d5284a"
   },
   {
-   "title": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
-   "url": "https://htcj-detroit.devpost.com/",
-   "source": "Devpost",
-   "type": "hackathon",
-   "organizer": "hack the concrete jungle",
-   "location": "Hybrid: Detroit + Online (pending)",
-   "online": false,
-   "turkey": false,
-   "start": null,
-   "end": null,
-   "deadline": "2027-01-24",
-   "prize": null,
-   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-   "summary": null,
-   "tags": [
-    "IoT",
-    "Machine Learning/AI",
-    "Robotic Process Automation"
-   ],
-   "first_seen": "2026-12-29",
-   "id": "33b44da0cef5"
-  },
-  {
    "title": "HackCWRU2027",
    "url": "https://hackcwru2027.devpost.com/",
    "source": "Devpost",
@@ -2944,25 +2921,6 @@ window.HACKRADAR_DATA = {
    "id": "a097a06cf531"
   },
   {
-   "title": "OpenAI Student Collective Codex Hackathon (Northeastern)",
-   "url": "https://luma.com/3y507ufp",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": "Northeastern",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/vc/709e2c94-c960-4df0-95dd-e063fdfa9aef.png",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-20",
-   "id": "ae74a2e5e7be"
-  },
-  {
    "title": "PLAiGround Hackathon",
    "url": "https://luma.com/vkmpbi0n",
    "source": "Luma",
@@ -3023,25 +2981,6 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-12-20",
    "id": "b4f2d396a753"
-  },
-  {
-   "title": "Volunteering: Cambridge's Largest AI Hackathon of 2027",
-   "url": "https://luma.com/yknoazai",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Hackbridge",
-   "location": "Cambridge, UK (venue TBC)",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/ou/dadebe8f-23e4-4ef3-88d8-0da2ccb0b243.png",
-   "summary": "Hackbridge",
-   "tags": [],
-   "first_seen": "2026-12-25",
-   "id": "38c20c32617c"
   },
   {
    "title": "Buildathon Paris by MongoDB & HYPE",
@@ -3355,25 +3294,6 @@ window.HACKRADAR_DATA = {
    "id": "641fdaf28dae"
   },
   {
-   "title": "ASU Video to Embodied AI Hackathon",
-   "url": "https://luma.com/asu-video-to-physical-ai-hackathon-jan-2027",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Voxel51 Events",
-   "location": "Tempe, AZ",
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/api-uploads/dx/7d12b292-f6fd-48c8-870b-cdb2ecbe8672.png",
-   "summary": "Voxel51 Events",
-   "tags": [],
-   "first_seen": "2026-12-29",
-   "id": "cc2e3333286b"
-  },
-  {
    "title": "Build for Illinois 2027",
    "url": "https://build-for-illinois-2027.devpost.com/",
    "source": "Devpost",
@@ -3395,25 +3315,6 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-16",
    "id": "cf5193773c39"
-  },
-  {
-   "title": "Buildathon #04: Build an Agent That Turns Demos Into Portfolios | Virtual AI House",
-   "url": "https://luma.com/cezr0s8i",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "AI House",
-   "location": null,
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-31",
-   "end": "2027-01-31",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-22.png",
-   "summary": "AI House",
-   "tags": [],
-   "first_seen": "2026-12-29",
-   "id": "8ead678e8b99"
   },
   {
    "title": "Delta Build - Hackathon",
@@ -3783,7 +3684,7 @@ window.HACKRADAR_DATA = {
    "start": null,
    "end": null,
    "deadline": "2027-02-01",
-   "prize": null,
+   "prize": "$73,026",
    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/148/662/datas/medium_square.png",
    "summary": null,
    "tags": [
@@ -3830,7 +3731,7 @@ window.HACKRADAR_DATA = {
    "end": null,
    "deadline": "2027-02-01",
    "prize": null,
-   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/345/datas/medium_square.png",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/333/626/datas/medium_square.png",
    "summary": null,
    "tags": [
     "Beginner Friendly",
@@ -3838,6 +3739,44 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-04",
    "id": "502e103a2d08"
+  },
+  {
+   "title": "Merch Hackathon",
+   "url": "https://luma.com/dnug2y60",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Catalyst Calendar",
+   "location": "Dublin, Ireland",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.unsplash.com/photo-1714070700737-24acfe6b957c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxfHxtZXJjaHxlbnwxfHx8fDE3OTY5MTQxMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+   "summary": "Catalyst Calendar",
+   "tags": [],
+   "first_seen": "2026-12-30",
+   "id": "2e61c9a2e94e"
+  },
+  {
+   "title": "Mia-Platform Hackathon Night: build a multiplayer video game in 1h!",
+   "url": "https://luma.com/pfhm8e6t",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Mia-Platform Master The Vibe - London",
+   "location": "London, United Kingdom",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/05/900ef830-5867-4dc2-927b-93712b90c0bd.png",
+   "summary": "Mia-Platform Master The Vibe - London",
+   "tags": [],
+   "first_seen": "2026-12-30",
+   "id": "45401127df12"
   },
   {
    "title": "HackTitan",
@@ -3945,6 +3884,25 @@ window.HACKRADAR_DATA = {
    "tags": [],
    "first_seen": "2026-12-24",
    "id": "671153f03aac"
+  },
+  {
+   "title": "Park Avenue: The Real Estate Hackathon",
+   "url": "https://luma.com/real-estate-hack",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "localhost:nyc",
+   "location": "New York, NY",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.unsplash.com/photo-1460551882935-745bdcaf8009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw1fHxjaHJ5c2xlciUyMGJ1aWxkaW5nfGVufDF8fHx8MTc5NjA5OTM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+   "summary": "localhost:nyc",
+   "tags": [],
+   "first_seen": "2026-12-30",
+   "id": "61cc76267194"
   },
   {
    "title": "Columbia DevFest 2027",
@@ -4117,6 +4075,29 @@ window.HACKRADAR_DATA = {
    "id": "35670f3bcafb"
   },
   {
+   "title": "QuantHacks",
+   "url": "https://quanthacks.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "QuantHacks",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-10",
+   "prize": "$5,040",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/336/718/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Fintech",
+    "Machine Learning/AI"
+   ],
+   "first_seen": "2026-12-30",
+   "id": "77572675afc3"
+  },
+  {
    "title": "TÜBİTAK 2204-B Ortaokul Öğrencileri Araştırma Projeleri Yarışması 2027",
    "url": "https://tubitak.gov.tr/en/announcement/2204-high-school-students-research-project-competition-and-2204-b-secondary-school-students-research-project-competition-2027-calls-published",
    "source": "Web",
@@ -4241,6 +4222,25 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-11-28",
    "id": "f512a9299a42"
+  },
+  {
+   "title": "AI Agent Hackathon Episode 6: Mathathon",
+   "url": "https://luma.com/ukai-9pfg",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "UK AI Agents Lab",
+   "location": "London, United Kingdom",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-07",
+   "end": "2027-02-13",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/8c/d7e57c0c-bea9-4bad-a869-ec8f50a35763.png",
+   "summary": "UK AI Agents Lab",
+   "tags": [],
+   "first_seen": "2026-12-30",
+   "id": "b0b9908a5863"
   },
   {
    "title": "AI for Human Impact",
@@ -4650,6 +4650,29 @@ window.HACKRADAR_DATA = {
    ],
    "first_seen": "2026-12-11",
    "id": "d4e1f6149b7f"
+  },
+  {
+   "title": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
+   "url": "https://htcj-detroit.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "hack the concrete jungle",
+   "location": "Hybrid: Detroit + Online (pending)",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-21",
+   "prize": null,
+   "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+   "summary": null,
+   "tags": [
+    "IoT",
+    "Machine Learning/AI",
+    "Robotic Process Automation"
+   ],
+   "first_seen": "2026-12-29",
+   "id": "33b44da0cef5"
   },
   {
    "title": "MEGA Hackathon 2027",
