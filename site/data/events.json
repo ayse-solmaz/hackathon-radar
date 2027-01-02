@@ -1,13 +1,13 @@
 {
- "updated_at": "2027-01-01T11:56:51+00:00",
- "count": 334,
+ "updated_at": "2027-01-02T10:57:31+00:00",
+ "count": 339,
  "sources": {
-  "Devpost": 151,
+  "Devpost": 156,
   "MLH": 24,
-  "Luma": 352,
+  "Luma": 342,
   "Coderspace": 1,
   "Techcareer": 0,
-  "Youthall": 2,
+  "Youthall": 1,
   "Anbean Kampüs": 34,
   "TEKNOFEST": 4,
   "Kaggle": 0,
@@ -79,25 +79,6 @@
    "tags": [],
    "first_seen": "2026-12-27",
    "id": "c9a15cbc3e9d"
-  },
-  {
-   "title": "ADIS Hackathon",
-   "url": "https://luma.com/sidv93w2",
-   "source": "Luma",
-   "type": "hackathon",
-   "organizer": "Personal",
-   "location": null,
-   "online": false,
-   "turkey": false,
-   "start": "2027-01-01",
-   "end": "2027-01-03",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/gallery-images/4p/23e6b8bd-968e-40be-8ba4-7b723aee77b9",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-10-30",
-   "id": "d14d30d800a0"
   },
   {
    "title": "BeyondTomorrow Summit",
@@ -261,7 +242,7 @@
    "end": "2027-01-04",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/fz/82bd7072-1d27-45e5-9bc3-d925c1242567.png",
+   "image": "https://images.lumacdn.com/uploads/to/2688ff39-9e90-49e0-b7a5-eae58c1af410.png",
    "summary": "Nomio 2026-2027",
    "tags": [],
    "first_seen": "2027-01-01",
@@ -368,7 +349,7 @@
    "end": "2027-01-06",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/uploads/8z/e94fb0cf-398c-4f8f-8450-843bbe271545.jpg",
+   "image": "https://images.lumacdn.com/uploads/99/39a82943-32ea-456f-9f31-57051bfe8103.jpg",
    "summary": "8x",
    "tags": [],
    "first_seen": "2026-12-24",
@@ -927,6 +908,29 @@
    "tags": [],
    "first_seen": "2026-12-28",
    "id": "a3c812221846"
+  },
+  {
+   "title": "CureHacks 2027",
+   "url": "https://curehacks-2027.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "CureOn",
+   "location": "The Fallser Club",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-10",
+   "prize": "$1,750",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/349/186/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Health",
+    "Social Good"
+   ],
+   "first_seen": "2027-01-02",
+   "id": "c3419b44fe68"
   },
   {
    "title": "DeFy'27",
@@ -1662,6 +1666,25 @@
    "tags": [],
    "first_seen": "2026-12-07",
    "id": "91fcc9b83b51"
+  },
+  {
+   "title": "$500 in prizes | Hackathon: Metro in the Bay Area",
+   "url": "https://luma.com/brv0w3zw",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "Renbu",
+   "location": "San Francisco, CA",
+   "online": false,
+   "turkey": false,
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/wq/44455373-b6a2-4284-b29a-071030975dbf.png",
+   "summary": "Renbu",
+   "tags": [],
+   "first_seen": "2027-01-02",
+   "id": "6ed5b5972194"
   },
   {
    "title": "200 OK: Web Data for AI Agents Hackathon by Oxylabs",
@@ -2793,7 +2816,7 @@
    "end": "2027-01-24",
    "deadline": null,
    "prize": null,
-   "image": "https://images.lumacdn.com/gallery-images/17/53eb7aa8-96be-4ea7-b52e-da82c82c445c.png",
+   "image": "https://images.lumacdn.com/uploads/0n/fab5784f-6d3a-4b08-a010-0bfdcc95c3a3.png",
    "summary": "Personal",
    "tags": [],
    "first_seen": "2026-12-23",
@@ -2844,6 +2867,29 @@
    ],
    "first_seen": "2026-12-20",
    "id": "d8b69194d712"
+  },
+  {
+   "title": "HackEMinds 2027",
+   "url": "https://hackeminds2027.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "MakEMinds",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-01-24",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/102/132/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "DevOps",
+    "Machine Learning/AI"
+   ],
+   "first_seen": "2027-01-02",
+   "id": "05791c816dfc"
   },
   {
    "title": "Hoya Hacks 2027",
@@ -3712,6 +3758,29 @@
    "id": "17fc8d3d5a2c"
   },
   {
+   "title": "CSC Kickstartathon",
+   "url": "https://csc-kickstartathon.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "The Webb Schools CSC",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-01",
+   "prize": "$350",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/345/800/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Social Good",
+    "Low/No Code"
+   ],
+   "first_seen": "2027-01-02",
+   "id": "3f32ec1ab0cf"
+  },
+  {
    "title": "Global Game Jam @ Walkthrough",
    "url": "https://luma.com/dkwnqwpf",
    "source": "Luma",
@@ -4313,6 +4382,25 @@
    "id": "f512a9299a42"
   },
   {
+   "title": "AI Agent Hackathon Episode 6: Mathathon",
+   "url": "https://luma.com/ukai-9pfg",
+   "source": "Luma",
+   "type": "hackathon",
+   "organizer": "UK AI Agents Lab",
+   "location": "London, United Kingdom",
+   "online": false,
+   "turkey": false,
+   "start": "2027-02-07",
+   "end": "2027-02-13",
+   "deadline": null,
+   "prize": null,
+   "image": "https://images.lumacdn.com/uploads/8c/d7e57c0c-bea9-4bad-a869-ec8f50a35763.png",
+   "summary": "UK AI Agents Lab",
+   "tags": [],
+   "first_seen": "2027-01-02",
+   "id": "b0b9908a5863"
+  },
+  {
    "title": "AI for Human Impact",
    "url": "https://aiforhumanimpact.devpost.com/",
    "source": "Devpost",
@@ -4836,6 +4924,29 @@
    "id": "d5e441ac6dd4"
   },
   {
+   "title": "TGH Innovation Sprint",
+   "url": "https://tgh-innovation-sprint.devpost.com/",
+   "source": "Devpost",
+   "type": "hackathon",
+   "organizer": "BŪP INNO",
+   "location": "TGH Innovation Center",
+   "online": false,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-02-23",
+   "prize": null,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/351/401/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Health",
+    "Machine Learning/AI"
+   ],
+   "first_seen": "2027-01-02",
+   "id": "10c2e306c15f"
+  },
+  {
    "title": "Launchly Project Sprint",
    "url": "https://launchlyapp.devpost.com/",
    "source": "Devpost",
@@ -4895,25 +5006,6 @@
    "tags": [],
    "first_seen": "2026-12-28",
    "id": "b84feeffd35f"
-  },
-  {
-   "title": "Live Pitch Contest",
-   "url": "https://luma.com/nbtm9787",
-   "source": "Luma",
-   "type": "yarisma",
-   "organizer": "Personal",
-   "location": "New York, NY",
-   "online": false,
-   "turkey": false,
-   "start": "2027-02-24",
-   "end": "2027-02-25",
-   "deadline": null,
-   "prize": null,
-   "image": "https://images.lumacdn.com/uploads/rx/ae8ac9fc-2157-492c-93f0-1474fed78289.jpg",
-   "summary": "Personal",
-   "tags": [],
-   "first_seen": "2026-12-24",
-   "id": "3a5e58311d07"
   },
   {
    "title": "Draki Pink Hackathon lll",
@@ -5566,6 +5658,29 @@
    ],
    "first_seen": "2026-12-31",
    "id": "bd114d779596"
+  },
+  {
+   "title": "NERALVORA Global Innovation Challenge 2027",
+   "url": "https://neralvora-hacks-2027.devpost.com/",
+   "source": "Devpost",
+   "type": "yarisma",
+   "organizer": "NERALVORA",
+   "location": "Online",
+   "online": true,
+   "turkey": false,
+   "start": null,
+   "end": null,
+   "deadline": "2027-03-12",
+   "prize": "€0",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/250/413/datas/medium_square.png",
+   "summary": null,
+   "tags": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Social Good"
+   ],
+   "first_seen": "2027-01-02",
+   "id": "68f9d352365d"
   },
   {
    "title": "Agents & APIs Hackathon Bangalore - Postman x Claude",
